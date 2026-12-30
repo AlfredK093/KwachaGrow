@@ -1,0 +1,34 @@
+{
+  "name": "kwachagrow",
+  "version": "2.4.1",
+  "description": "KwachaGrow — Save, Invest, Grow. CBM-licensed microfinance app for Malawi.",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo 'No build step needed — static HTML app'",
+    "android": "npx cap sync android && npx cap open android",
+    "ios": "npx cap sync ios && npx cap open ios",
+    "sync": "npx cap sync",
+    "add:android": "npx cap add android",
+    "add:ios": "npx cap add ios",
+    "lint": "echo 'No linter configured'",
+    "cap": "npx cap"
+  },
+  "keywords": ["malawi", "microfinance", "fintech", "capacitor", "ionic"],
+  "author": "KwachaGrow Ltd",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@capacitor/app": "^6.0.0",
+    "@capacitor/camera": "^6.0.0",
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/haptics": "^6.0.0",
+    "@capacitor/local-notifications": "^6.0.0",
+    "@capacitor/push-notifications": "^6.0.0",
+    "@capacitor/splash-screen": "^6.0.0",
+    "@capacitor/status-bar": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/ios": "^6.0.0"
+  }
+}

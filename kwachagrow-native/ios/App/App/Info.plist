@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+    <!-- App identity -->
+    <key>CFBundleName</key>
+    <string>KwachaGrow</string>
+    <key>CFBundleDisplayName</key>
+    <string>KwachaGrow</string>
+    <key>CFBundleIdentifier</key>
+    <string>mw.kwachagrow.app</string>
+    <key>CFBundleVersion</key>
+    <string>10</string>
+    <key>CFBundleShortVersionString</key>
+    <string>2.4.1</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleExecutable</key>
+    <string>App</string>
+
+    <!-- Supported orientations -->
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationPortraitUpsideDown</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+
+    <!-- Status bar -->
+    <key>UIStatusBarStyle</key>
+    <string>UIStatusBarStyleLightContent</string>
+    <key>UIViewControllerBasedStatusBarAppearance</key>
+    <true/>
+
+    <!-- ── Permission descriptions (required by App Store) ── -->
+    <key>NSCameraUsageDescription</key>
+    <string>KwachaGrow needs camera access to photograph your ID documents and selfie for KYC verification required by the Reserve Bank of Malawi.</string>
+
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>KwachaGrow needs access to your photos to upload identity documents for KYC verification.</string>
+
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>KwachaGrow needs to save document photos for KYC verification.</string>
+
+    <key>NSFaceIDUsageDescription</key>
+    <string>KwachaGrow uses Face ID to securely unlock your account without entering your PIN.</string>
+
+    <key>NSUserNotificationsUsageDescription</key>
+    <string>KwachaGrow sends alerts for loan payments due, deposits received, interest credited, and security events.</string>
+
+    <!-- ── Deep links ── -->
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>mw.kwachagrow.app</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>kwachagrow</string>
+            </array>
+        </dict>
+    </array>
+
+    <!-- ── Universal links (Associated Domains) ── -->
+    <key>com.apple.developer.associated-domains</key>
+    <array>
+        <string>applinks:kwachagrow.mw</string>
+    </array>
+
+    <!-- ── App Transport Security ── -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoadsInWebContent</key>
+        <false/>
+        <key>NSExceptionDomains</key>
+        <dict>
+            <!-- Production API: full HTTPS only -->
+            <key>kwachagrow.mw</key>
+            <dict>
+                <key>NSExceptionAllowsInsecureHTTPLoads</key>
+                <false/>
+                <key>NSIncludesSubdomains</key>
+                <true/>
+            </dict>
+            <!-- Dev only: allow localhost -->
+            <key>localhost</key>
+            <dict>
+                <key>NSExceptionAllowsInsecureHTTPLoads</key>
+                <true/>
+            </dict>
+        </dict>
+    </dict>
+
+    <!-- ── Background modes ── -->
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>remote-notification</string>
+        <string>fetch</string>
+    </array>
+
+    <!-- ── Capacitor main view controller ── -->
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+
+    <!-- ── Privacy manifest (required iOS 17+) ── -->
+    <key>NSPrivacyTrackingUsage</key>
+    <false/>
+
+</dict>
+</plist>
